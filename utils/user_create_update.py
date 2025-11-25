@@ -122,7 +122,7 @@ def create_or_edit_user(driver, wait, contact_roles, data):
 
                 return "SKIP"
             else:
-                print("❗ User DOES NOT have all required roles. Updating roles now...")
+                print("User DOES NOT have all required roles. Updating roles now...")
                 print("Existing roles:", clean_roles)
                 print("Missing roles:", list(required_set - existing_set))
 
