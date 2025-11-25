@@ -1,13 +1,13 @@
-def get_test_data():
-    data = {
-        "ORGANISATION_NAME": "BELKO - Telenet Group NV/SA",
-        "SYSTEM_USER_NAME": "MAYUR.MARADIYA_BELKO",
-        "FIRST_NAME": "Mayur",
-        "LAST_NAME": "Maradiya",
-        "PASSWORD": "Test@123",
-        "EMAIL": "mayur.maradiya@nextgenclearing.com",
-        "ORG_NAME": "BELKO - Telenet Group NV/SA",
-        "CONTACT_ROLE": "IOTRON Pro",
-        "CONTACT_ROLES": ["IOTRON Light", "IOTRON What-If"]
-    }
-    return data
+import json
+import os
+
+def get_all_users():
+    """Reads multiple user records from test_data.json"""
+    json_path = os.path.join(os.path.dirname(__file__), "test_data.json")
+    with open(json_path, "r") as f:
+        data = json.load(f)
+    return data["users"]
+
+
+
+
