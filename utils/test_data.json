@@ -1,0 +1,59 @@
+{
+	"users": [ 
+		{
+	        "ORGANISATION_NAME": "BELKO - Telenet Group NV/SA",
+	        "SYSTEM_USER_NAME": "MAYUR.MARADIYA_BELKO",
+	        "FIRST_NAME": "Mayur",
+	        "LAST_NAME": "Maradiya",
+	        "PASSWORD": "Test@123",
+	        "EMAIL": "mayur.maradiya@nextgenclearing.com",
+	        "ORG_NAME": "BELKO - Telenet Group NV/SA",
+	        "CONTACT_ROLE": "IOTRON Pro",
+	        "CONTACT_ROLES": ["IOTRON Light", "IOTRON What-If"]
+	    },
+	    {
+	        "ORGANISATION_NAME": "AUSOP - Optus Mobile Pty Ltd",
+	        "SYSTEM_USER_NAME": "MAYUR.MARADIYA_AUSOP",
+	        "FIRST_NAME": "Mayur",
+	        "LAST_NAME": "Maradiya",
+	        "PASSWORD": "Test@123",
+	        "EMAIL": "mayur.maradiya@nextgenclearing.com",
+	        "ORG_NAME": "AUSOP - Optus Mobile Pty Ltd",
+	        "CONTACT_ROLE": "IOTRON Pro",
+	        "CONTACT_ROLES": ["IOTRON Light", "IOTRON What-If"]
+	    },
+	    {
+	        "ORGANISATION_NAME": "ZAFMN - MTN South Africa",
+	        "SYSTEM_USER_NAME": "MAYUR.MARADIYA_ZAFMN",
+	        "FIRST_NAME": "Mayur",
+	        "LAST_NAME": "Maradiya",
+	        "PASSWORD": "Test@123",
+	        "EMAIL": "mayur.maradiya@nextgenclearing.com",
+	        "ORG_NAME": "ZAFMN - MTN South Africa",
+	        "CONTACT_ROLE": "IOTRON Pro",
+	        "CONTACT_ROLES": ["IOTRON Light", "IOTRON What-If"]
+	    },
+	    {
+	        "ORGANISATION_NAME": "HKGTC - Hong Kong Telecommunications (HKT)",
+	        "SYSTEM_USER_NAME": "MAYUR.MARADIYA_HKGTC",
+	        "FIRST_NAME": "Mayur",
+	        "LAST_NAME": "Maradiya",
+	        "PASSWORD": "Test@123",
+	        "EMAIL": "mayur.maradiya@nextgenclearing.com",
+	        "ORG_NAME": "HKGTC - Hong Kong Telecommunications (HKT)",
+	        "CONTACT_ROLE": "IOTRON Pro",
+	        "CONTACT_ROLES": ["IOTRON Light", "IOTRON What-If"]
+	    },
+		{
+	        "ORGANISATION_NAME": "GBROR - EE Limited (GBROR)",
+	        "SYSTEM_USER_NAME": "MAYUR.MARADIYA_GBROR",
+	        "FIRST_NAME": "Mayur",
+	        "LAST_NAME": "Maradiya",
+	        "PASSWORD": "Test@123",
+	        "EMAIL": "mayur.maradiya@nextgenclearing.com",
+	        "ORG_NAME": "GBROR - EE Limited (GBROR)",
+	        "CONTACT_ROLE": "IOTRON Pro",
+	        "CONTACT_ROLES": ["IOTRON Light", "IOTRON What-If"]
+		}
+	]
+}
