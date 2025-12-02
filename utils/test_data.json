@@ -54,6 +54,17 @@
 	        "ORG_NAME": "GBROR - EE Limited (GBROR)",
 	        "CONTACT_ROLE": "IOTRON Pro",
 	        "CONTACT_ROLES": ["IOTRON Light", "IOTRON What-If"]
+		},
+		{
+	        "ORGANISATION_NAME": "AREDU - Emirates Integrated Telecommunications Company PJSC",
+	        "SYSTEM_USER_NAME": "MAYUR.MARADIYA_AREDU",
+	        "FIRST_NAME": "Mayur",
+	        "LAST_NAME": "Maradiya",
+	        "PASSWORD": "Test@123",
+	        "EMAIL": "mayur.maradiya@nextgenclearing.com",
+	        "ORG_NAME": "AREDU - Emirates Integrated Telecommunications Company PJSC",
+	        "CONTACT_ROLE": "IOTRON Pro",
+	        "CONTACT_ROLES": ["IOTRON Light", "IOTRON What-If"]
 		}
 	]
 }
