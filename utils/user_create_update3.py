@@ -3,7 +3,6 @@ from selenium.webdriver.common.by import By
 from selenium.webdriver.support.ui import Select
 from selenium.webdriver.support import expected_conditions as EC
 
-# Keep the same function name so your main.py can call it unchanged
 def create_or_edit_user(driver, wait, contact_roles, data):
     """
     Create or edit a system user, ensure contact_roles are assigned.
@@ -129,7 +128,7 @@ def create_or_edit_user(driver, wait, contact_roles, data):
             contact_role_dropdown = wait.until(EC.presence_of_element_located((By.XPATH, dynamic_xpath)))
             Select(contact_role_dropdown).select_by_visible_text(role)
             time.sleep(0.2)
-            print(f"Role '{role}' added in dropdown {dynamic_xpath}")
+            print(f"Role '{role}' added in Dropdown")
 
     def submit_and_return_to_system_users():
         """

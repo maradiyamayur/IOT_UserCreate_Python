@@ -8,4 +8,4 @@ def login(driver, wait, username, password):
     driver.find_element(By.ID, 'P22_USERNAME').send_keys(username)
     driver.find_element(By.ID, 'P22_PASSWORD').send_keys(password)
     driver.find_element(By.ID, 'P22_LOGIN').click()
-    print("Logged in successfully")
+    #print("Logged in successfully")
